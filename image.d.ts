@@ -1,4 +1,4 @@
-// created to remoe the linting errors on the constants file
+// created to remove the linting errors on the constants file
 declare module "*.png" {
   const value: any;
   export default value;

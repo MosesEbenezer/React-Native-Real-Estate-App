@@ -10,7 +10,8 @@ export default function Index() {
         alignItems: "center",
       }}
     >
-      <Text className="font-bold mb-4 font-rubik text-3xl">Welcome to ReState!</Text>
+      {/* <Text className="font-rubik-bold">Welcome to ReState!</Text> */}
+      <Text className="mb-4 font-rubik-medium text-3xl">Welcome to ReState!</Text>
       <Link href='/sign-in'> Sign In</Link>
       <Link href='/explore'> Explore</Link>
       <Link href='/profile'> Profile</Link>

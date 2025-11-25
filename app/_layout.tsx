@@ -3,6 +3,8 @@ import "./global.css";
 import { useFonts } from "expo-font"
 import { useEffect } from "react";
 
+// SplashScreen.preventAutoHideAsync();
+
 export default function RootLayout() {
   const [fontsLoaded] = useFonts({
     "Rubik-ExtraBold": require('../assets/fonts/Rubik-ExtraBold.ttf'),
@@ -22,5 +24,5 @@ export default function RootLayout() {
 
   if(!fontsLoaded) return null;
 
-  return <Stack />;
+  return <Stack  screenOptions={{ headerShown: false }}/>;
 }
